@@ -527,6 +527,7 @@ function confirmCurrentAnswer(isYes) {
 
 function continueAfterNameCheck(name) {
   answers.fullName = name;
+  screen = "question";
   advanceQuestion();
 }
 
