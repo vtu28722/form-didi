@@ -6,6 +6,7 @@ Form Didi is a voice-first form-filling prototype for people who find reading or
 
 - **Chrome:** open `index.html` directly. Microphone access and speech recognition support can vary by browser and origin.
 - **Localhost:** from this folder, run `python3 -m http.server`, then open `http://localhost:8000` in Chrome.
+- **Docker:** with Docker Compose installed, run `docker compose up` from this folder, then open `http://localhost:3000` in Chrome. Press Ctrl+C to stop the server.
 - **Live:** once GitHub Pages is enabled, use the repository's Pages URL.
 
 There is no backend, account, API key, database, build step, or network submission. Speech recognition and speech synthesis use the browser Web Speech API. Browser speech recognition may use an online service; no API keys are needed. If voice recognition is unavailable or microphone permission is denied, use the typed answer field.
