@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c35">
+  <title>Form Didi — Speak your form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app" id="app" aria-live="polite">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Form Didi home">Form <span>Didi</span></a>
+      <label class="demo-toggle" for="demo-mode">
+        <input id="demo-mode" type="checkbox">
+        <span id="demo-label">Demo mode</span>
+      </label>
+    </header>
+    <div id="view"></div>
+    <footer class="utilities" aria-label="Voice and navigation controls">
+      <form id="typed-form" class="typed-form">
+        <label class="sr-only" for="typed-input" id="typed-label">Type your answer</label>
+        <input id="typed-input" autocomplete="off" aria-describedby="typed-hint">
+        <button class="button button-primary" id="typed-submit" type="submit">Continue</button>
+      </form>
+      <p class="hint" id="typed-hint"></p>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <div class="utility-actions">
+        <button class="button button-mic" id="listen-button" type="button"></button>
+        <button class="button button-secondary" id="repeat-button" type="button"></button>
+        <button class="button button-secondary" id="back-button" type="button"></button>
+        <button class="button button-secondary" id="restart-button" type="button"></button>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
